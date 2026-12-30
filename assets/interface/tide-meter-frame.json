@@ -1,0 +1,43 @@
+{
+  "frames": {
+    "tide-meter-frame 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 108,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 108,
+        "h": 12
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "tide-meter-frame.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 108,
+      "h": 12
+    },
+    "scale": "1",
+    "frameTags": [],
+    "pivots": {
+      "tide-meter-frame": {
+        "x": 54,
+        "y": 11
+      }
+    }
+  }
+}

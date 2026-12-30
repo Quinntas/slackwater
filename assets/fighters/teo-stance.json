@@ -1,0 +1,451 @@
+{
+  "frames": {
+    "teo-stance 0": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 46,
+          "angle": -45
+        },
+        "shoulder": {
+          "x": 75,
+          "y": 51
+        }
+      }
+    },
+    "teo-stance 1": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 129,
+          "y": 71,
+          "angle": 20
+        },
+        "shoulder": {
+          "x": 101,
+          "y": 51
+        }
+      }
+    },
+    "teo-stance 2": {
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 129,
+          "y": 58,
+          "angle": -15
+        },
+        "shoulder": {
+          "x": 100,
+          "y": 50
+        }
+      }
+    },
+    "teo-stance 3": {
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 130,
+          "y": 52,
+          "angle": -15
+        },
+        "shoulder": {
+          "x": 98,
+          "y": 45
+        }
+      }
+    },
+    "teo-stance 4": {
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 125,
+          "y": 76,
+          "angle": 30
+        },
+        "shoulder": {
+          "x": 100,
+          "y": 52
+        }
+      }
+    },
+    "teo-stance 5": {
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 127,
+          "y": 79,
+          "angle": 25
+        },
+        "shoulder": {
+          "x": 102,
+          "y": 56
+        }
+      }
+    },
+    "teo-stance 6": {
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 130,
+          "y": 58,
+          "angle": -10
+        },
+        "shoulder": {
+          "x": 98,
+          "y": 48
+        }
+      }
+    },
+    "teo-stance 7": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 130,
+          "y": 72,
+          "angle": 20
+        },
+        "shoulder": {
+          "x": 101,
+          "y": 51
+        }
+      }
+    },
+    "teo-stance 8": {
+      "frame": {
+        "x": 176,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 130,
+          "y": 62,
+          "angle": 5
+        },
+        "shoulder": {
+          "x": 101,
+          "y": 53
+        }
+      }
+    },
+    "teo-stance 9": {
+      "frame": {
+        "x": 352,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 125,
+          "y": 79,
+          "angle": 35
+        },
+        "shoulder": {
+          "x": 102,
+          "y": 57
+        }
+      }
+    },
+    "teo-stance 10": {
+      "frame": {
+        "x": 528,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 114,
+          "y": 57,
+          "angle": -65
+        },
+        "shoulder": {
+          "x": 102,
+          "y": 50
+        }
+      }
+    },
+    "teo-stance 11": {
+      "frame": {
+        "x": 704,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 118,
+          "y": 56,
+          "angle": -55
+        },
+        "shoulder": {
+          "x": 104,
+          "y": 48
+        }
+      }
+    },
+    "teo-stance 12": {
+      "frame": {
+        "x": 880,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 129,
+          "y": 73,
+          "angle": 25
+        },
+        "shoulder": {
+          "x": 100,
+          "y": 51
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "teo-stance.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1056,
+      "h": 384
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 1,
+        "to": 6,
+        "direction": "forward"
+      },
+      {
+        "name": "walk",
+        "from": 7,
+        "to": 12,
+        "direction": "forward"
+      }
+    ],
+    "pivots": {
+      "teo-stance": {
+        "x": 88,
+        "y": 125
+      }
+    }
+  }
+}

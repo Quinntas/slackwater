@@ -1,0 +1,428 @@
+{
+  "frames": {
+    "bruna-tricks 0": {
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 55,
+          "angle": -80
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 51
+        }
+      }
+    },
+    "bruna-tricks 1": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 80,
+      "anchors": {
+        "hand": {
+          "x": 58,
+          "y": 122,
+          "angle": 90
+        },
+        "shoulder": {
+          "x": 70,
+          "y": 84
+        }
+      }
+    },
+    "bruna-tricks 2": {
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 80,
+      "anchors": {
+        "hand": {
+          "x": 51,
+          "y": 122,
+          "angle": 90
+        },
+        "shoulder": {
+          "x": 65,
+          "y": 79
+        }
+      }
+    },
+    "bruna-tricks 3": {
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 80,
+      "anchors": {
+        "hand": {
+          "x": 43,
+          "y": 122,
+          "angle": 90
+        },
+        "shoulder": {
+          "x": 60,
+          "y": 80
+        }
+      }
+    },
+    "bruna-tricks 4": {
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 80,
+      "anchors": {
+        "hand": {
+          "x": 54,
+          "y": 96,
+          "angle": 100
+        },
+        "shoulder": {
+          "x": 73,
+          "y": 63
+        }
+      }
+    },
+    "bruna-tricks 5": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 90,
+      "anchors": {
+        "hand": {
+          "x": 58,
+          "y": 60,
+          "angle": 135
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 39
+        }
+      }
+    },
+    "bruna-tricks 6": {
+      "frame": {
+        "x": 176,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 90,
+      "anchors": {
+        "hand": {
+          "x": 36,
+          "y": 56,
+          "angle": 160
+        },
+        "shoulder": {
+          "x": 61,
+          "y": 39
+        }
+      }
+    },
+    "bruna-tricks 7": {
+      "frame": {
+        "x": 352,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 90,
+      "anchors": {
+        "hand": {
+          "x": 43,
+          "y": 63,
+          "angle": 150
+        },
+        "shoulder": {
+          "x": 71,
+          "y": 47
+        }
+      }
+    },
+    "bruna-tricks 8": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 144,
+          "y": 77,
+          "angle": 10
+        },
+        "shoulder": {
+          "x": 96,
+          "y": 68
+        }
+      }
+    },
+    "bruna-tricks 9": {
+      "frame": {
+        "x": 176,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 101,
+          "y": 84,
+          "angle": -15
+        },
+        "shoulder": {
+          "x": 84,
+          "y": 69
+        }
+      }
+    },
+    "bruna-tricks 10": {
+      "frame": {
+        "x": 352,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 123,
+          "y": 55,
+          "angle": -15
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 58
+        }
+      }
+    },
+    "bruna-tricks 11": {
+      "frame": {
+        "x": 528,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 84,
+          "y": 61,
+          "angle": -60
+        },
+        "shoulder": {
+          "x": 71,
+          "y": 58
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "bruna-tricks.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 704,
+      "h": 512
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "sweep",
+        "from": 1,
+        "to": 4,
+        "direction": "forward",
+        "repeat": "1"
+      },
+      {
+        "name": "airkick",
+        "from": 5,
+        "to": 7,
+        "direction": "forward",
+        "repeat": "1"
+      },
+      {
+        "name": "throw",
+        "from": 8,
+        "to": 11,
+        "direction": "forward",
+        "repeat": "1"
+      }
+    ],
+    "pivots": {
+      "bruna-tricks": {
+        "x": 88,
+        "y": 125
+      }
+    }
+  }
+}

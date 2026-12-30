@@ -1,0 +1,219 @@
+{
+  "frames": {
+    "teo-moves 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 1": {
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 2": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 3": {
+      "frame": {
+        "x": 176,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 4": {
+      "frame": {
+        "x": 352,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 5": {
+      "frame": {
+        "x": 528,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 6": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    },
+    "teo-moves 7": {
+      "frame": {
+        "x": 0,
+        "y": 384,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "teo-moves.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 704,
+      "h": 512
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "crouch",
+        "from": 0,
+        "to": 1,
+        "direction": "forward",
+        "repeat": "1"
+      },
+      {
+        "name": "jump",
+        "from": 2,
+        "to": 5,
+        "direction": "forward",
+        "repeat": "1"
+      },
+      {
+        "name": "guard",
+        "from": 6,
+        "to": 6,
+        "direction": "forward",
+        "repeat": "1"
+      },
+      {
+        "name": "crouch-guard",
+        "from": 7,
+        "to": 7,
+        "direction": "forward",
+        "repeat": "1"
+      }
+    ],
+    "pivots": {
+      "teo-moves": {
+        "x": 88,
+        "y": 125
+      }
+    }
+  }
+}

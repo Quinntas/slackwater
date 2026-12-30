@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slackwater</title>
+<style>
+  html, body { height: 100%; margin: 0; background: #0d0914; color: #fcf5e0; overflow: hidden; }
+  body { display: grid; place-items: center; font: 16px monospace; }
+  canvas { display: block; image-rendering: pixelated; }
+</style>
+</head>
+<body>
+<canvas id="screen" width="384" height="216" aria-label="Slackwater, a fighting game"></canvas>
+<script src="assets/bundle.js"></script>
+<script src="src/moves.js"></script>
+<script src="src/logic.js"></script>
+<script src="src/render.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

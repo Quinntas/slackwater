@@ -1,0 +1,43 @@
+{
+  "frames": {
+    "portrait-frame 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 36,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 36,
+        "h": 36
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "portrait-frame.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 36,
+      "h": 36
+    },
+    "scale": "1",
+    "frameTags": [],
+    "pivots": {
+      "portrait-frame": {
+        "x": 18,
+        "y": 35
+      }
+    }
+  }
+}

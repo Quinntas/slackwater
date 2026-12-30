@@ -1,0 +1,451 @@
+{
+  "frames": {
+    "bruna-stance 0": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 55,
+          "angle": -80
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 51
+        }
+      }
+    },
+    "bruna-stance 1": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 56,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 50
+        }
+      }
+    },
+    "bruna-stance 2": {
+      "frame": {
+        "x": 176,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 55,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 49
+        }
+      }
+    },
+    "bruna-stance 3": {
+      "frame": {
+        "x": 352,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 54,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 48
+        }
+      }
+    },
+    "bruna-stance 4": {
+      "frame": {
+        "x": 528,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 83,
+          "y": 56,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 73,
+          "y": 50
+        }
+      }
+    },
+    "bruna-stance 5": {
+      "frame": {
+        "x": 704,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 83,
+          "y": 58,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 73,
+          "y": 52
+        }
+      }
+    },
+    "bruna-stance 6": {
+      "frame": {
+        "x": 880,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 130,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 57,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 51
+        }
+      }
+    },
+    "bruna-stance 7": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 56,
+          "angle": -30
+        },
+        "shoulder": {
+          "x": 68,
+          "y": 53
+        }
+      }
+    },
+    "bruna-stance 8": {
+      "frame": {
+        "x": 176,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 56,
+          "angle": -30
+        },
+        "shoulder": {
+          "x": 69,
+          "y": 53
+        }
+      }
+    },
+    "bruna-stance 9": {
+      "frame": {
+        "x": 352,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 85,
+          "y": 62,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 75,
+          "y": 56
+        }
+      }
+    },
+    "bruna-stance 10": {
+      "frame": {
+        "x": 528,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 84,
+          "y": 56,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 74,
+          "y": 50
+        }
+      }
+    },
+    "bruna-stance 11": {
+      "frame": {
+        "x": 704,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 52,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 46
+        }
+      }
+    },
+    "bruna-stance 12": {
+      "frame": {
+        "x": 880,
+        "y": 128,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 100,
+      "anchors": {
+        "hand": {
+          "x": 82,
+          "y": 55,
+          "angle": -62
+        },
+        "shoulder": {
+          "x": 72,
+          "y": 49
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "bruna-stance.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1056,
+      "h": 384
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 1,
+        "to": 6,
+        "direction": "forward"
+      },
+      {
+        "name": "walk",
+        "from": 7,
+        "to": 12,
+        "direction": "forward"
+      }
+    ],
+    "pivots": {
+      "bruna-stance": {
+        "x": 88,
+        "y": 125
+      }
+    }
+  }
+}

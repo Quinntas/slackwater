@@ -1,0 +1,113 @@
+{
+  "frames": {
+    "hot-rivet 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 32
+      },
+      "duration": 100
+    },
+    "hot-rivet 1": {
+      "frame": {
+        "x": 56,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 32
+      },
+      "duration": 100
+    },
+    "hot-rivet 2": {
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 32
+      },
+      "duration": 100
+    },
+    "hot-rivet 3": {
+      "frame": {
+        "x": 168,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 32
+      },
+      "duration": 100
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "hot-rivet.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 224,
+      "h": 32
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "loop",
+        "from": 0,
+        "to": 3,
+        "direction": "forward"
+      }
+    ],
+    "pivots": {
+      "hot-rivet": {
+        "x": 28,
+        "y": 31
+      }
+    }
+  }
+}

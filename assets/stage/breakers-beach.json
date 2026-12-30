@@ -1,0 +1,65 @@
+{
+  "frames": {
+    "breakers-beach 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 216
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 216
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 216
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "breakers-beach.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 576,
+      "h": 216
+    },
+    "scale": "1",
+    "frameTags": [],
+    "layers": [
+      {
+        "name": "sky",
+        "image": "breakers-beach.0-sky.png",
+        "scroll": 0.1
+      },
+      {
+        "name": "far",
+        "image": "breakers-beach.1-far.png",
+        "scroll": 0.3
+      },
+      {
+        "name": "middle",
+        "image": "breakers-beach.2-middle.png",
+        "scroll": 0.65
+      },
+      {
+        "name": "near",
+        "image": "breakers-beach.3-near.png",
+        "scroll": 1
+      }
+    ],
+    "pivots": {
+      "breakers-beach": {
+        "x": 288,
+        "y": 215
+      }
+    }
+  }
+}

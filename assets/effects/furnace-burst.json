@@ -1,0 +1,156 @@
+{
+  "frames": {
+    "furnace-burst 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    },
+    "furnace-burst 1": {
+      "frame": {
+        "x": 112,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    },
+    "furnace-burst 2": {
+      "frame": {
+        "x": 224,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    },
+    "furnace-burst 3": {
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    },
+    "furnace-burst 4": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    },
+    "furnace-burst 5": {
+      "frame": {
+        "x": 560,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 112,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 112,
+        "h": 144
+      },
+      "duration": 60
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "furnace-burst.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 672,
+      "h": 144
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "burst",
+        "from": 0,
+        "to": 5,
+        "direction": "forward",
+        "repeat": "1"
+      }
+    ],
+    "pivots": {
+      "furnace-burst": {
+        "x": 56,
+        "y": 143
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "frames": {
+    "timer-plate 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 40,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 40,
+        "h": 34
+      },
+      "duration": 120
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "timer-plate.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 40,
+      "h": 34
+    },
+    "scale": "1",
+    "frameTags": [],
+    "pivots": {
+      "timer-plate": {
+        "x": 20,
+        "y": 33
+      }
+    }
+  }
+}

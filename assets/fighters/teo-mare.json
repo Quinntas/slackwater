@@ -1,0 +1,54 @@
+{
+  "frames": {
+    "teo-mare 0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 176,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 176,
+        "h": 128
+      },
+      "duration": 120,
+      "anchors": {
+        "hand": {
+          "x": 81,
+          "y": 46,
+          "angle": -45
+        },
+        "shoulder": {
+          "x": 75,
+          "y": 51
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "spritely",
+    "version": "1",
+    "image": "teo-mare.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 176,
+      "h": 128
+    },
+    "scale": "1",
+    "frameTags": [],
+    "pivots": {
+      "teo-mare": {
+        "x": 88,
+        "y": 125
+      }
+    }
+  }
+}
